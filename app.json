@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "ELYSIAN",
+    "slug": "elysian-ai-stylist",
+    "scheme": "elysian",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.elysian.aistylist"
+    },
+    "android": {
+      "package": "com.elysian.aistylist"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image-picker"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
