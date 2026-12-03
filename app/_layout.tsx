@@ -1,0 +1,1 @@
+import React from 'react';import {Stack} from 'expo-router';import {ClosetProvider} from '../src/context/ClosetContext';import {StatusBar} from 'expo-status-bar';export default function Layout(){return <ClosetProvider><StatusBar style="dark"/><Stack screenOptions={{headerShown:false}}/></ClosetProvider>}
